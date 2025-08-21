@@ -1,0 +1,12 @@
+{
+	"appId": "com.Jose.sudokugame",
+	"appName": "Sudoku Game",
+	"webDir": "build",
+	"server": {
+		"androidScheme": "https"
+	},
+	"ios": {
+		"scheme": "SudokuGame"
+	},
+	"packageClassList": []
+}

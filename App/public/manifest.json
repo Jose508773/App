@@ -1,0 +1,47 @@
+{
+  "short_name": "Sudoku",
+  "name": "Sudoku - Classic Number Puzzle",
+  "description": "A beautiful and challenging Sudoku game for mobile and desktop",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#f8fafc",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "screenshot2.png",
+      "sizes": "1242x2208",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Game",
+      "short_name": "New",
+      "description": "Start a new Sudoku game",
+      "url": "/?new=true"
+    },
+    {
+      "name": "Continue",
+      "short_name": "Continue",
+      "description": "Continue your last game",
+      "url": "/?continue=true"
+    }
+  ]
+}
